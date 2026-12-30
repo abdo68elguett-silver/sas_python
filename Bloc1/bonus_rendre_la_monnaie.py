@@ -1,10 +1,23 @@
 montant = int(input("entrez le Monnaie : "))
 
 monnaie_50 = montant // 50
-monnaie_20 = (montant % 50) // 20
-monnaie_10 = (((montant % 50)) % 20 ) // 10
-monnaie_5 = ((((montant % 50)) % 20 ) % 10) // 5
-monnaie_1 = (((((montant % 50)) % 20 ) % 10) % 5) // 1
+montant = montant % 50
+
+monnaie_20 = montant // 20
+montant = montant % 20
+
+monnaie_10 = montant // 10
+montant = montant % 10
+
+
+
+monnaie_5 = montant // 5
+montant = montant % 5
+
+monnaie_2 = montant // 2
+montant = montant % 2
+
+monnaie_1 = montant 
 
 print(f"Monnaie à rendre : {montant}")
 print(f"Billets de 50 : {monnaie_50}")
