@@ -19,9 +19,10 @@ for n in range(1, 8):
     if n == 6:
         break
     print(n)  
-"""    
+  
 fruits = ["apple", "banana", "cherry"]
 for x in fruits:
   if x == "banana":
     continue
   print(x)
+"""  
